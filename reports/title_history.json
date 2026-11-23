@@ -2288,6 +2288,12 @@
         "Fast-JEPA: Advancing the Success-Latency Frontier for Latent World Models",
         "DMT-Attack: Diffusion-Prior Texture Search for Closed-Loop Vision-Language-Action Policies"
       ]
+    },
+    {
+      "run_at": "2026-11-23T08:30:51Z",
+      "lookback_days": 2,
+      "paper_count": 0,
+      "titles": []
     }
   ]
 }
