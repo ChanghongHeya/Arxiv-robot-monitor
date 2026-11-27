@@ -2365,6 +2365,39 @@
         "AgentMoT: An Agentic Mixture-of-Transformers for End-to-End Autonomous Driving",
         "ColonoWorld: Camera-Controlled Full-Procedure Colonoscopy Video Generation"
       ]
+    },
+    {
+      "run_at": "2026-11-27T09:22:32Z",
+      "lookback_days": 2,
+      "paper_count": 26,
+      "titles": [
+        "Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs",
+        "RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies",
+        "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
+        "Was the Model Given the Right Action? Auditing and Repairing Action Interfaces in Navigation World Models",
+        "A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models",
+        "RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution",
+        "Do We Still Need Reinforcement Learning When We Can Read the World Model?",
+        "Motion Beyond Pixels: Learning Future Visual Representations for Object-Centric Dynamics",
+        "Commit2Drive: Perception-Grounded Language Decisions as Commitments for Trajectory Planning in Vision-Language-Action Driving Models",
+        "$μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation",
+        "M$^{2}$AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation",
+        "Reference-Model-Guided Distributed MPC for UAV Swarm Formation Flying Under Switching Directed Graphs",
+        "Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation",
+        "Long-Horizon Planning with Latent World Models via Graph Anchors",
+        "HoloBrain-0.5 Technical Report",
+        "Most of the Way There: Turning a Strong Video Prior into an Action-Conditioned World Model",
+        "Can Visual World Models See Force?",
+        "One Patch, Many Policies: Object-Associated Physical Patch Attacks on Robotic Manipulation",
+        "Beyond Natural-Language Instructions: Temporal Logic as a Task Language for VLA Models with Visual-Logical Fusion",
+        "Co-World Model for Human-Video-to-Robot Transfer via Co-Constructed Shared Latent Dynamics",
+        "Rehearse in 3D, Render in 2D: Physically Consistent and Editable Robot World Models",
+        "DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training",
+        "Escapingthe instruction blackhole of vision-language-action policies via optimal-transport wormholes",
+        "CamAct: Learning Robotic Manipulation from In-the-Wild Videos via Camera Motion",
+        "WorldPhy: Benchmarking Fine-Grained Physical Plausibility of World Models in Robotics",
+        "A Simple Yet Effective Agent for Open-World Aerial Object Search"
+      ]
     }
   ]
 }
