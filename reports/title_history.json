@@ -2398,6 +2398,12 @@
         "WorldPhy: Benchmarking Fine-Grained Physical Plausibility of World Models in Robotics",
         "A Simple Yet Effective Agent for Open-World Aerial Object Search"
       ]
+    },
+    {
+      "run_at": "2026-11-29T08:15:16Z",
+      "lookback_days": 2,
+      "paper_count": 0,
+      "titles": []
     }
   ]
 }
