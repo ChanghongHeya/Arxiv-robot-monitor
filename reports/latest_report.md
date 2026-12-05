@@ -1,477 +1,356 @@
 # arXiv Monitor Report
 
-- Generated at: 2026-12-04 01:40 UTC
-- Relevant papers: 43
+- Generated at: 2026-12-05 08:43 UTC
+- Relevant papers: 32
 
-## Praxis-1: From Video Pretraining to Robot Control
+## Introspective Features for Failure Prediction in Vision-Language-Action Models
 
-- arXiv: https://arxiv.org/abs/2612.04352
-- Published: 2026-12-02
-- Queries: robot_foundation
-- Method: heuristic
-- Topic: robot_foundation
-- Confidence: 95
-- Reason: 命中关键词: action model, foundation model, robot, robot foundation model, world action model
-- Summary: 机器人大模型方向: Praxis-1 is a visuomotor policy built on a 27B-parameter mixture-of-experts video foundation model。
-
-## Fast and Adaptive Visual Memory for Video and World Models
-
-- arXiv: https://arxiv.org/abs/2612.04174
-- Published: 2026-12-02
-- Queries: world_model
-- Method: heuristic
-- Topic: world_model
-- Confidence: 80
-- Reason: 命中关键词: world action models, world models
-- Summary: 世界模型方向: We present CodecMem, a fast (100+ fps) and adaptive codec for long-context video and world models。
-
-## Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action
-
-- arXiv: https://arxiv.org/abs/2612.04141
-- Published: 2026-12-02
-- Queries: robot_foundation
-- Method: heuristic
-- Topic: robot_foundation
-- Confidence: 95
-- Reason: 命中关键词: manipulation, robot, robotic, vision language action, vla, world action models
-- Summary: 机器人大模型方向: Recent vision-language-action (VLA) models leverage pre-trained vision-language models (VLMs) for robotic manipulation, while emerging world-action models (WAMs) extend this paradi。
-
-## Behavioral Hijacking of World Models
-
-- arXiv: https://arxiv.org/abs/2612.04135
-- Published: 2026-12-02
-- Queries: world_model
-- Method: heuristic
-- Topic: world_model
-- Confidence: 70
-- Reason: 命中关键词: dynamics model, manipulation, robotic, world models
-- Summary: 世界模型方向: Video-generative world models have demonstrated remarkable capabilities in synthesizing realistic and physically plausible videos。
-
-## JudgeJEPA: Outcome-Aware Latent World Modeling via Group-Relative Feedback
-
-- arXiv: https://arxiv.org/abs/2612.04116
-- Published: 2026-12-02
-- Queries: world_model
-- Method: heuristic
-- Topic: robot_foundation
-- Confidence: 95
-- Reason: 命中关键词: embodied, large language model, multimodal, world models
-- Summary: 机器人大模型方向: Learning predictive world models in latent space has emerged as a prominent paradigm for physical reasoning and control。
-
-## SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation
-
-- arXiv: https://arxiv.org/abs/2612.04110
-- Published: 2026-12-02
-- Queries: world_model, robot_foundation
-- Method: heuristic
-- Topic: robot_foundation
-- Confidence: 95
-- Reason: 命中关键词: navigation, uav, vision language action, vla, world model
-- Summary: 机器人大模型方向: Aerial vision-language navigation requires a UAV to translate high-level task intent into 3D actions as motion continuously changes its pose and observation。
-
-## PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation
-
-- arXiv: https://arxiv.org/abs/2612.04051
-- Published: 2026-12-02
-- Queries: robot_foundation
-- Method: heuristic
-- Topic: robot_foundation
-- Confidence: 95
-- Reason: 命中关键词: manipulation, robot, robotic, vision language action, vla
-- Summary: 机器人大模型方向: Vision-language-action (VLA) models have made rapid progress in robotic manipulation, yet the policy acts with no sense of the pace at which its own execution unfolds, whether it i。
-
-## PhysVerse: Deformable Simulation-Ready 4D World Modeling from Monocular Videos
-
-- arXiv: https://arxiv.org/abs/2612.04049
-- Published: 2026-12-02
-- Queries: world_model
-- Method: heuristic
-- Topic: world_model
-- Confidence: 60
-- Reason: 命中关键词: robotic, world model
-- Summary: 世界模型方向: World modeling aims to predict future observations while retaining a scene state for downstream use。
-
-## Denoising-Time Heterogeneity in VLA Action Generation: A Controlled Study via Step-Wise Expert Aggregation
-
-- arXiv: https://arxiv.org/abs/2612.03961
-- Published: 2026-12-02
+- arXiv: https://arxiv.org/abs/2612.06308
+- Published: 2026-12-03
 - Queries: robot_foundation
 - Method: heuristic
 - Topic: robot_foundation
 - Confidence: 60
 - Reason: 命中关键词: vision language action, vla
-- Summary: 机器人大模型方向: Denoising-based Vision-Language-Action (VLA) policies are often parameterized by a single denoiser shared across denoising time。
+- Summary: 机器人大模型方向: Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations。
 
-## CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models
+## DexNDF: Object-Aware Geometric Dexterous Hand Priors
 
-- arXiv: https://arxiv.org/abs/2612.03945
-- Published: 2026-12-02
+- arXiv: https://arxiv.org/abs/2612.06306
+- Published: 2026-12-03
 - Queries: world_model
 - Method: heuristic
 - Topic: world_model
-- Confidence: 80
-- Reason: 命中关键词: world model, world models
-- Summary: 世界模型方向: The real world involves many mechanisms that are difficult for a single world model to capture comprehensively。
+- Confidence: 95
+- Reason: 命中关键词: grasping, manipulation, model predictive control, predictive control, robot
+- Summary: 世界模型方向: Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations。
 
-## Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models
+## Agentic Policies: A Tutorial
 
-- arXiv: https://arxiv.org/abs/2612.03897
-- Published: 2026-12-02
+- arXiv: https://arxiv.org/abs/2612.06301
+- Published: 2026-12-03
 - Queries: robot_foundation
 - Method: heuristic
 - Topic: robot_foundation
-- Confidence: 80
-- Reason: 命中关键词: robot, vision language action, vla
-- Summary: 机器人大模型方向: Vision-Language-Action (VLA) models map visual observations and language instructions into executable robot actions。
+- Confidence: 70
+- Reason: 命中关键词: foundation models, robot, robotics
+- Summary: 机器人大模型方向: General-purpose policies are a goal of modern robotics。
 
-## Learning over Imagined Observations for N-Agent Ad Hoc Teamwork
+## SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning
 
-- arXiv: https://arxiv.org/abs/2612.03884
-- Published: 2026-12-02
-- Queries: world_model
-- Method: heuristic
-- Topic: world_model
-- Confidence: 80
-- Reason: 命中关键词: world model, world models
-- Summary: 世界模型方向: N-agent ad hoc teamwork (NAHT) requires a controlled subteam of agents to cooperate with uncontrolled teammates whose behaviors are unknown in advance。
-
-## DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies
-
-- arXiv: https://arxiv.org/abs/2612.03855
-- Published: 2026-12-02
+- arXiv: https://arxiv.org/abs/2612.06289
+- Published: 2026-12-03
 - Queries: robot_foundation
 - Method: heuristic
 - Topic: robot_foundation
-- Confidence: 80
-- Reason: 命中关键词: robot, vision language action, vla
-- Summary: 机器人大模型方向: Flow-based Vision-Language-Action (VLA) policies generate actions with flow matching, yet their vanilla sampling remains sensitive to variations in instructions, robot states, and 。
+- Confidence: 90
+- Reason: 命中关键词: foundation models, manipulation, robot, robotic
+- Summary: 机器人大模型方向: Robotic foundation models require post-training for contact-rich manipulation, ideally in one multi-task policy instead of per-task specialists。
 
-## Where Should VLA Policies Take Over? Learning Capability Regions for Handoff State Selection
+## Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates
 
-- arXiv: https://arxiv.org/abs/2612.03777
-- Published: 2026-12-02
+- arXiv: https://arxiv.org/abs/2612.06252
+- Published: 2026-12-03
 - Queries: robot_foundation
 - Method: heuristic
 - Topic: robot_foundation
-- Confidence: 80
-- Reason: 命中关键词: robot, vision language action, vla
-- Summary: 机器人大模型方向: A motion controller may reach several poses near an object, but a frozen Vision-Language-Action (VLA) policy can grasp reliably from some and fail from others。
+- Confidence: 70
+- Reason: 命中关键词: robot, robotics, vision language action
+- Summary: 机器人大模型方向: Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts。
 
-## DriveForge: An Open Foundation for Multi-Camera Driving Video Synthesis and Real-Time Simulation
+## Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients
 
-- arXiv: https://arxiv.org/abs/2612.03708
-- Published: 2026-12-02
+- arXiv: https://arxiv.org/abs/2612.06199
+- Published: 2026-12-03
 - Queries: world_model
 - Method: heuristic
 - Topic: world_model
 - Confidence: 60
-- Reason: 命中关键词: autonomous driving, world model
-- Summary: 世界模型方向: Scalable training and evaluation of autonomous driving policies call for generative engines that support both controllable data synthesis and high-fidelity, real-time multi-camera 。
+- Reason: 命中关键词: robot, world model
+- Summary: 世界模型方向: Learning robot dexterity from human hand-object interaction remains a central challenge。
 
-## C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer
+## Autonomous navigation of interconnected tethered drones in a partially known environment with obstacles
 
-- arXiv: https://arxiv.org/abs/2612.03677
-- Published: 2026-12-02
+- arXiv: https://arxiv.org/abs/2612.06188
+- Published: 2026-12-03
 - Queries: world_model
 - Method: heuristic
 - Topic: world_model
+- Confidence: 60
+- Reason: 命中关键词: model predictive control, navigation, predictive control
+- Summary: 世界模型方向: Systems of tethered multicopters are multi-copter drones connected one to the other by an electric tether providing energy and communication。
+
+## RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model
+
+- arXiv: https://arxiv.org/abs/2612.06159
+- Published: 2026-12-03
+- Queries: world_model
+- Method: heuristic
+- Topic: world_model
+- Confidence: 60
+- Reason: 命中关键词: robot, world model
+- Summary: 世界模型方向: Humanoid robots have made significant progress in motion control and whole-body motion tracking。
+
+## LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts
+
+- arXiv: https://arxiv.org/abs/2612.06147
+- Published: 2026-12-03
+- Queries: robot_foundation
+- Method: heuristic
+- Topic: robot_foundation
 - Confidence: 70
-- Reason: 命中关键词: robot, world model, world models
-- Summary: 世界模型方向: Predicting how a physical system behaves after a structural change, such as wiring a new generator into a power grid or reusing a leg model on another robot, is hard because the pr。
+- Reason: 命中关键词: generalist robot, manipulation, robot
+- Summary: 机器人大模型方向: A deployed generalist robot policy continually produces rollouts that can be used to improve its performance。
 
-## Noise-Space Safety Corrector for Vision-Language-Action Models
+## S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models
 
-- arXiv: https://arxiv.org/abs/2612.03665
-- Published: 2026-12-02
+- arXiv: https://arxiv.org/abs/2612.06133
+- Published: 2026-12-03
 - Queries: robot_foundation
 - Method: heuristic
 - Topic: robot_foundation
 - Confidence: 95
 - Reason: 命中关键词: manipulation, robotic, vision language action, vla
-- Summary: 机器人大模型方向: Vision-Language-Action (VLA) models have demonstrated strong generalization capabilities across diverse robotic manipulation tasks。
+- Summary: 机器人大模型方向: Memory-augmented Vision-Language-Action (VLA) models hold strong promise for long-horizon robotic manipulation, yet their effectiveness remains limited by dual sparsity: (1) decisi。
 
-## Complete3D: Unified 3D Scene Reconstruction and Completion
+## SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning
 
-- arXiv: https://arxiv.org/abs/2612.03578
-- Published: 2026-12-02
+- arXiv: https://arxiv.org/abs/2612.06090
+- Published: 2026-12-03
 - Queries: robot_foundation
 - Method: heuristic
 - Topic: robot_foundation
-- Confidence: 90
-- Reason: 命中关键词: embodied, multimodal, navigation, robot
-- Summary: 机器人大模型方向: Robot simulation and embodied AI require complete, faithful 3D environments, yet occlusions and limited viewpoint coverage leave real-world captures incomplete。
+- Confidence: 95
+- Reason: 命中关键词: embodied, embodied foundation model, foundation model, manipulation, multimodal, robot
+- Summary: 机器人大模型方向: How training data are organized shapes what a model learns。
 
-## From World Dynamics to Task Progress: Task-State World Models for Embodied Decision-Making
+## Exploration through Splicing
 
-- arXiv: https://arxiv.org/abs/2612.03548
-- Published: 2026-12-02
-- Queries: world_model
+- arXiv: https://arxiv.org/abs/2612.06076
+- Published: 2026-12-03
+- Queries: world_model, robot_foundation
 - Method: heuristic
 - Topic: robot_foundation
 - Confidence: 95
-- Reason: 命中关键词: embodied, multimodal, world model, world models
-- Summary: 机器人大模型方向: Long-horizon embodied tasks require effective action selection and reliable task-completion assessment。
+- Reason: 命中关键词: action model, robot, vision language action, world model
+- Summary: 机器人大模型方向: Generative robot policies and planners are fit to demonstrations, so sampling them mostly returns paths close to the ones they were shown, even when other valid paths would serve t。
 
-## Meta-Learned Test-Time Adaptation of Latent World Models via Counterfactual Supervision
+## Scaling Neural Network Verification with Distributed $αβ$-CROWN
 
-- arXiv: https://arxiv.org/abs/2612.03543
-- Published: 2026-12-02
+- arXiv: https://arxiv.org/abs/2612.06067
+- Published: 2026-12-03
+- Queries: robot_foundation
+- Method: heuristic
+- Topic: robot_foundation
+- Confidence: 80
+- Reason: 命中关键词: action model, robot, vision language action
+- Summary: 机器人大模型方向: Neural network verification provides formal guarantees on model behavior, yet hard verification problems still take hours to days because state-of-the-art verifiers cannot make eff。
+
+## DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks
+
+- arXiv: https://arxiv.org/abs/2612.06043
+- Published: 2026-12-03
+- Queries: robot_foundation
+- Method: heuristic
+- Topic: robot_foundation
+- Confidence: 95
+- Reason: 命中关键词: manipulation, robot, vision language action, vla
+- Summary: 机器人大模型方向: We propose DemoPrior, a one-shot video-to-action approach that learns a vision-language-action (VLA) policy to imitate unseen manipulation tasks from a single demonstration video。
+
+## DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models
+
+- arXiv: https://arxiv.org/abs/2612.06007
+- Published: 2026-12-03
+- Queries: robot_foundation
+- Method: heuristic
+- Topic: robot_foundation
+- Confidence: 50
+- Reason: 命中关键词: autonomous driving, vision language action
+- Summary: 机器人大模型方向: High-resolution images and multi-view, multi-frame observations impose substantial inference costs on vision-language-action models for autonomous driving。
+
+## Next-WAM: Any-to-any World Action Model for Robotic Manipulation
+
+- arXiv: https://arxiv.org/abs/2612.05971
+- Published: 2026-12-03
+- Queries: robot_foundation
+- Method: heuristic
+- Topic: robot_foundation
+- Confidence: 95
+- Reason: 命中关键词: action model, embodied, manipulation, multimodal, robot, robotic
+- Summary: 机器人大模型方向: Vision-Language-Action (VLA) models and World-Action Models (WAMs) have advanced robot manipulation by leveraging multimodal understanding and predictive modeling, respectively。
+
+## The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences
+
+- arXiv: https://arxiv.org/abs/2612.05956
+- Published: 2026-12-03
+- Queries: world_model, robot_foundation
+- Method: heuristic
+- Topic: world_model
+- Confidence: 60
+- Reason: 命中关键词: robot, world model
+- Summary: 世界模型方向: Move the camera away from its training view, and a robot policy often fails, although the task has not changed。
+
+## Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures
+
+- arXiv: https://arxiv.org/abs/2612.05836
+- Published: 2026-12-03
+- Queries: robot_foundation
+- Method: heuristic
+- Topic: robot_foundation
+- Confidence: 95
+- Reason: 命中关键词: embodied, manipulation, vision language action, world action models
+- Summary: 机器人大模型方向: Completing a manipulation sequence does not guarantee wet-lab task success: an agent may still spill a reagent, miss a target mass, or overshoot a titration endpoint。
+
+## Cosmos as a Few-Shot Robot Learner
+
+- arXiv: https://arxiv.org/abs/2612.05803
+- Published: 2026-12-03
 - Queries: world_model
 - Method: heuristic
 - Topic: world_model
+- Confidence: 60
+- Reason: 命中关键词: robot, world models
+- Summary: 世界模型方向: Pretrained world models offer a potential foundation for data-efficient robot learning, yet the best way to extract useful representations for control is unclear。
+
+## Learning Task Completion: Unified Training for VLA and Egocentric Video
+
+- arXiv: https://arxiv.org/abs/2612.05789
+- Published: 2026-12-03
+- Queries: robot_foundation
+- Method: heuristic
+- Topic: robot_foundation
+- Confidence: 95
+- Reason: 命中关键词: manipulation, robotic, vision language action, vla
+- Summary: 机器人大模型方向: Vision-language-action (VLA) policies and streaming egocentric video models must track task progress when recurring visual scenes correspond to different stages of completion。
+
+## Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models
+
+- arXiv: https://arxiv.org/abs/2612.05733
+- Published: 2026-12-03
+- Queries: robot_foundation
+- Method: heuristic
+- Topic: robot_foundation
+- Confidence: 95
+- Reason: 命中关键词: embodied, manipulation, robot, vision language action, vla
+- Summary: 机器人大模型方向: Robot chain-of-thought (CoT) reasoning can improve the performance and generalization of Vision-Language-Action (VLA) policies by generating intermediate reasoning before predictin。
+
+## ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice
+
+- arXiv: https://arxiv.org/abs/2612.05720
+- Published: 2026-12-03
+- Queries: robot_foundation
+- Method: heuristic
+- Topic: robot_foundation
 - Confidence: 80
-- Reason: 命中关键词: world model, world models
-- Summary: 世界模型方向: Latent world models enable closed-loop planning by predicting future states under candidate action sequences, but distribution shifts can degrade these predictions。
+- Reason: 命中关键词: manipulation, vision language action, vla
+- Summary: 机器人大模型方向: Online reinforcement learning (RL) can improve the diverse manipulation capabilities of pretrained vision-language-action (VLA) models, especially in millimeter-level precision ali。
 
-## LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning
+## What Transfers to Action: Linking VLM Capabilities to VLA Performance
 
-- arXiv: https://arxiv.org/abs/2612.03534
-- Published: 2026-12-02
+- arXiv: https://arxiv.org/abs/2612.05699
+- Published: 2026-12-03
+- Queries: robot_foundation
+- Method: heuristic
+- Topic: robot_foundation
+- Confidence: 95
+- Reason: 命中关键词: manipulation, robotic, vision language action, vla
+- Summary: 机器人大模型方向: Robotic manipulation requires generalization across diverse tasks, objects, and scenes。
+
+## Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors
+
+- arXiv: https://arxiv.org/abs/2612.05666
+- Published: 2026-12-03
+- Queries: robot_foundation
+- Method: heuristic
+- Topic: robot_foundation
+- Confidence: 95
+- Reason: 命中关键词: manipulation, robot, vision language action, vla
+- Summary: 机器人大模型方向: Humanoid robots performing contact-rich tasks must maintain motion tracking accuracy and whole-body balance under external loads。
+
+## When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT
+
+- arXiv: https://arxiv.org/abs/2612.05650
+- Published: 2026-12-03
 - Queries: robot_foundation
 - Method: heuristic
 - Topic: robot_foundation
 - Confidence: 80
 - Reason: 命中关键词: robot, vision language action, vla
-- Summary: 机器人大模型方向: Many robot tasks require long-horizon memory, yet most vision-language-action (VLA) models condition only on current observations or a small set of past frames。
+- Summary: 机器人大模型方向: Vision-language-action (VLA) models promise general robot policies built on pretrained vision-language models, but most results come from large GPUs, large datasets and multi-task 。
 
-## SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models
+## One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit
 
-- arXiv: https://arxiv.org/abs/2612.03522
-- Published: 2026-12-02
-- Queries: robot_foundation
-- Method: heuristic
-- Topic: robot_foundation
-- Confidence: 95
-- Reason: 命中关键词: manipulation, robot, vision language action, vla
-- Summary: 机器人大模型方向: Long-horizon memory-dependent manipulation requires Vision-Language-Action (VLA) models to remember past observations and executed actions。
-
-## World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution
-
-- arXiv: https://arxiv.org/abs/2612.03472
-- Published: 2026-12-02
-- Queries: robot_foundation
-- Method: heuristic
-- Topic: robot_foundation
-- Confidence: 95
-- Reason: 命中关键词: action model, robot, vision language action, vla, world action model
-- Summary: 机器人大模型方向: Vision-language-action (VLA) and world-action model (WAM) policies can fail at familiar tasks when lighting, sensor noise, object color, or workspace texture changes。
-
-## UA-WAM: Unified Action Representation For World Action Model
-
-- arXiv: https://arxiv.org/abs/2612.03374
-- Published: 2026-12-02
-- Queries: robot_foundation
-- Method: heuristic
-- Topic: robot_foundation
-- Confidence: 95
-- Reason: 命中关键词: action model, embodied, foundation models, manipulation, robot, robotic
-- Summary: 机器人大模型方向: Learning dexterous manipulation with world action models (WAMs) is limited by the scarcity of dexterous-hand data and their fragmentation across hardware designs, which hinder join。
-
-## AeroChrono: A Geometry-Guided Temporal Vision-Language-Action Model for Fine-Grained UAV Flight
-
-- arXiv: https://arxiv.org/abs/2612.03337
-- Published: 2026-12-02
-- Queries: robot_foundation
-- Method: heuristic
-- Topic: robot_foundation
-- Confidence: 95
-- Reason: 命中关键词: action model, uav, vision language action, vla
-- Summary: 机器人大模型方向: Language-guided fine-grained UAV flight requires translating short instructions and egocentric observations into continuous, precise low-level flight actions。
-
-## Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models
-
-- arXiv: https://arxiv.org/abs/2612.03325
-- Published: 2026-12-02
-- Queries: robot_foundation
-- Method: heuristic
-- Topic: robot_foundation
-- Confidence: 95
-- Reason: 命中关键词: action model, embodied, robot, vision language action, vla
-- Summary: 机器人大模型方向: Physical AI needs models that turn language into precise physical action。
-
-## RCVA: Reality-Consistent Visual Augmentation for Trajectory-Compatible Task Transfer and Instruction Grounding in VLA Models
-
-- arXiv: https://arxiv.org/abs/2612.03293
-- Published: 2026-12-02
-- Queries: robot_foundation
-- Method: heuristic
-- Topic: robot_foundation
-- Confidence: 95
-- Reason: 命中关键词: foundation models, manipulation, robot, robotic, vision language action, vla
-- Summary: 机器人大模型方向: Vision-language-action (VLA) models have achieved strong performance in robotic manipulation, yet adapting them to new tasks remains constrained by costly real-world demonstrations。
-
-## MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation
-
-- arXiv: https://arxiv.org/abs/2612.03290
-- Published: 2026-12-02
-- Queries: robot_foundation
-- Method: heuristic
-- Topic: robot_foundation
-- Confidence: 90
-- Reason: 命中关键词: embodied, manipulation, robot, vision language action
-- Summary: 机器人大模型方向: Robot manipulation depends on metric state: object and end-effector positions and orientations in physical units。
-
-## Situated Learning: Grounding Actions in Task Context
-
-- arXiv: https://arxiv.org/abs/2612.03264
-- Published: 2026-12-02
-- Queries: robot_foundation
-- Method: heuristic
-- Topic: robot_foundation
-- Confidence: 95
-- Reason: 命中关键词: manipulation, robot, vision language action, vla
-- Summary: 机器人大模型方向: Robot demonstrations encode actions together with the local goals, contact relations, and physical conditions that connect successive operations。
-
-## T2S-MPC: Real-Time Online Adaptive Model Predictive Control for Continuously Changing Dynamics
-
-- arXiv: https://arxiv.org/abs/2612.03242
-- Published: 2026-12-02
+- arXiv: https://arxiv.org/abs/2612.05638
+- Published: 2026-12-03
 - Queries: world_model
 - Method: heuristic
 - Topic: world_model
-- Confidence: 95
-- Reason: 命中关键词: dynamics model, dynamics models, locomotion, model predictive control, predictive control
-- Summary: 世界模型方向: Robots deployed in the physical world often operate under time-varying dynamics, where evolving disturbances, contact conditions, and system properties can cause persistent model m。
+- Confidence: 80
+- Reason: 命中关键词: embodied, manipulation, world models
+- Summary: 世界模型方向: World models now keep persistent, geometry-consistent latent memory, but each consumer rebuilds its own copy: a latent cache for video generation, a rendered snapshot for language 。
 
-## Not Where You Think: Which Steps Matter to Robot Policies
+## Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements
 
-- arXiv: https://arxiv.org/abs/2612.03212
-- Published: 2026-12-02
+- arXiv: https://arxiv.org/abs/2612.05635
+- Published: 2026-12-03
 - Queries: robot_foundation
 - Method: heuristic
 - Topic: robot_foundation
-- Confidence: 95
-- Reason: 命中关键词: grasping, robot, vision language action, world action models
-- Summary: 机器人大模型方向: A common assumption in robot learning is that the steps that matter are the contact events, such as grasping an object and releasing it。
-
-## AUC-CoT: Action-Uncertainty-Conditioned Chain-of-Thought Reasoning for Vision-Language-Action Models
-
-- arXiv: https://arxiv.org/abs/2612.03209
-- Published: 2026-12-02
-- Queries: robot_foundation
-- Method: heuristic
-- Topic: robot_foundation
-- Confidence: 95
-- Reason: 命中关键词: manipulation, robot, robotic, vision language action, vla
-- Summary: 机器人大模型方向: Recent work has explored augmenting Vision-Language-Action (VLA) models with Chain-of-Thought (CoT) reasoning to improve robotic manipulation by generating intermediate deliberativ。
-
-## Language-Guided Vision-Token Selection for Communication-Efficient Split Inference of Vision-Language-Action Models
-
-- arXiv: https://arxiv.org/abs/2612.03186
-- Published: 2026-12-02
-- Queries: robot_foundation
-- Method: heuristic
-- Topic: robot_foundation
-- Confidence: 95
-- Reason: 命中关键词: large language model, robot, vision language action, vla
-- Summary: 机器人大模型方向: Vision-Language-Action (VLA) models are too large to run continuously on a mobile robot, which makes split inference attractive: the robot keeps the vision encoder and offloads the。
-
-## InterTrojan: Interaction-Aware Backdoor Attacks on Multi-Agent Vision-Language-Action Systems
-
-- arXiv: https://arxiv.org/abs/2612.03110
-- Published: 2026-12-02
-- Queries: robot_foundation
-- Method: heuristic
-- Topic: robot_foundation
-- Confidence: 95
-- Reason: 命中关键词: embodied, robot, vision language action, vla
-- Summary: 机器人大模型方向: Vision-language-action (VLA) models are moving from single-robot control to teams of embodied agents that share a workspace, observe one another, and coordinate over long horizons。
-
-## WAVE-Nav: Weather-Aware Visual Forecasting for UAV Object Navigation
-
-- arXiv: https://arxiv.org/abs/2612.03100
-- Published: 2026-12-02
-- Queries: world_model
-- Method: heuristic
-- Topic: world_model
 - Confidence: 50
-- Reason: 命中关键词: navigation, uav, world model
-- Summary: 世界模型方向: UAV object navigation with image-specified goals guides drones toward target objects, supporting tasks such as search and rescue and infrastructure inspection。
+- Reason: 命中关键词: manipulation, vision language action
+- Summary: 机器人大模型方向: Demonstrations are a major recurring cost of imitation learning, yet the data a manipulation skill needs is still found by trial, through repeated rounds of collection, training an。
 
-## When Vision Falters: Vision-Language-Action Control for Indoor UAVs
+## Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval
 
-- arXiv: https://arxiv.org/abs/2612.03092
-- Published: 2026-12-02
+- arXiv: https://arxiv.org/abs/2612.05625
+- Published: 2026-12-03
 - Queries: robot_foundation
 - Method: heuristic
 - Topic: robot_foundation
-- Confidence: 80
-- Reason: 命中关键词: uav, vision language action, vla
-- Summary: 机器人大模型方向: In indoor applications such as inspection and search, unmanned aerial vehicles (UAVs) need to execute precise flight maneuvers following language instructions。
-
-## SafeRoute-MoE: Safety-Criticality-Aware Deterministic Routing for Real-Time Driving Vision-Language-Action Models
-
-- arXiv: https://arxiv.org/abs/2612.03080
-- Published: 2026-12-02
-- Queries: robot_foundation
-- Method: heuristic
-- Topic: robot_foundation
-- Confidence: 60
-- Reason: 命中关键词: vision language action, vla
-- Summary: 机器人大模型方向: Driving vision-language-action (VLA) models increasingly adopt Mixture-of-Experts (MoE) routing to balance representation capacity and computational cost across diverse driving man。
-
-## CrashTransfer: Evaluating Autonomous Vehicle Safety with Dashcam Crash-Conditioned World Models
-
-- arXiv: https://arxiv.org/abs/2612.03058
-- Published: 2026-12-02
-- Queries: world_model
-- Method: heuristic
-- Topic: world_model
 - Confidence: 95
-- Reason: 命中关键词: autonomous driving, autonomous vehicle, world model, world models
-- Summary: 世界模型方向: Assessing the safety of autonomous driving policies requires evaluation in realistic scenarios with exposure to crashes and near-misses that are undesirable to collect at scale wit。
+- Reason: 命中关键词: manipulation, robot, vision language action, vla
+- Summary: 机器人大模型方向: Vision-language-action (VLA) models remain brittle on contact-rich manipulation。
 
-## CONMAN: Steering LLM Agent Actions via Contrastive World Model Manipulation
+## When Action History Overrides Vision: Understanding and Mitigating Late-Layer Copying in Multimodal Game Agents
 
-- arXiv: https://arxiv.org/abs/2612.03051
-- Published: 2026-12-02
-- Queries: world_model
+- arXiv: https://arxiv.org/abs/2612.05412
+- Published: 2026-12-03
+- Queries: robot_foundation
 - Method: heuristic
 - Topic: robot_foundation
 - Confidence: 90
-- Reason: 命中关键词: large language model, manipulation, world model
-- Summary: 机器人大模型方向: Large language model (LLM) agents can enhance action planning by leveraging a world model (WM) to predict the resulting next state for each candidate action, which is then scored b。
+- Reason: 命中关键词: multimodal, vision language action, vla
+- Summary: 机器人大模型方向: Vision-language-action (VLA) agents in 3D games condition each step on recent video frames and their own past actions to sustain motion across occlusions。
 
-## RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos
+## WBench-Long: Benchmarking Interactive World Models from Minute to Hour
 
-- arXiv: https://arxiv.org/abs/2612.03019
-- Published: 2026-12-02
+- arXiv: https://arxiv.org/abs/2612.05396
+- Published: 2026-12-03
 - Queries: world_model
 - Method: heuristic
 - Topic: world_model
-- Confidence: 95
-- Reason: 命中关键词: manipulation, robot, world model, world models
-- Summary: 世界模型方向: Robot world models often rely on embodiment-specific action interfaces and robot interaction data, so they transfer poorly across embodiments。
+- Confidence: 60
+- Reason: 命中关键词: navigation, world models
+- Summary: 世界模型方向: Interactive world models must follow navigation commands and preserve spatial memory over long interactions。
 
-## To Imagine Is to Decide: Post-Training World-Action Models with Hierarchical Credit Assignment
+## Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies
 
-- arXiv: https://arxiv.org/abs/2612.03011
-- Published: 2026-12-02
-- Queries: world_model
+- arXiv: https://arxiv.org/abs/2612.05317
+- Published: 2026-12-03
+- Queries: robot_foundation
 - Method: heuristic
-- Topic: world_model
+- Topic: robot_foundation
 - Confidence: 80
-- Reason: 命中关键词: world action models, world model
-- Summary: 世界模型方向: World-action models (WAMs) place a generative model of the future inside the policy: before acting, they imagine what will happen and then act under that imagination。
+- Reason: 命中关键词: manipulation, vision language action, vla
+- Summary: 机器人大模型方向: Vision-Language-Action (VLA) policies usually execute whatever a single decode proposes, so one out-of-phase action chunk can sink a long-horizon episode。
 
-## AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment
+## CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation
 
-- arXiv: https://arxiv.org/abs/2612.03001
-- Published: 2026-12-02
+- arXiv: https://arxiv.org/abs/2612.05268
+- Published: 2026-12-03
 - Queries: robot_foundation
 - Method: heuristic
 - Topic: robot_foundation
 - Confidence: 95
-- Reason: 命中关键词: multimodal, navigation, uav, vision language action
-- Summary: 机器人大模型方向: Vision-language navigation for unmanned aerial vehicles requires visual interpretation and continuous control in three-dimensional environments。
-
-## ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation
-
-- arXiv: https://arxiv.org/abs/2612.02981
-- Published: 2026-12-02
-- Queries: robot_foundation
-- Method: heuristic
-- Topic: robot_foundation
-- Confidence: 95
-- Reason: 命中关键词: foundation models, grasping, manipulation, navigation, robot, vision language action
-- Summary: 机器人大模型方向: End-to-end vision-language-action (VLA) policies entangle high-level semantic reasoning with embodiment-specific motor control, leading to severe performance drops under scene layo。
+- Reason: 命中关键词: action model, generalist robot, manipulation, robot, vision language action, vla
+- Summary: 机器人大模型方向: Generalist robot policies, including vision-language-action (VLA) models and world-action models (WAMs), are typically pre-trained on data from many embodiments and then fine-tuned。
