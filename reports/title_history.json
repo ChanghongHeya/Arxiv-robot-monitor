@@ -2560,6 +2560,12 @@
         "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies",
         "CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation"
       ]
+    },
+    {
+      "run_at": "2026-12-07T09:21:22Z",
+      "lookback_days": 2,
+      "paper_count": 0,
+      "titles": []
     }
   ]
 }
