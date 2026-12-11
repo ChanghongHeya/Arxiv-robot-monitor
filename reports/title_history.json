@@ -2634,6 +2634,50 @@
         "RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play",
         "W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts"
       ]
+    },
+    {
+      "run_at": "2026-12-11T16:00:14Z",
+      "lookback_days": 2,
+      "paper_count": 37,
+      "titles": [
+        "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids",
+        "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+        "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+        "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+        "DONK: Multiplayer World Models with Generative World State",
+        "Real-Time VLAs with World Model Foresight",
+        "Boosting Driving World Models with LiDAR Supervision",
+        "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+        "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+        "Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models",
+        "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+        "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning",
+        "PhAIL: Real-Robot Policy Benchmarking from First Principles",
+        "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation",
+        "AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning",
+        "Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control",
+        "FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models",
+        "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models",
+        "TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback",
+        "Vfly: Learning Visual Dynamics for Drone Flight",
+        "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery",
+        "Learning Latent Skills for Hierarchical World Models",
+        "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures",
+        "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies",
+        "ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models",
+        "BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy",
+        "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian",
+        "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+        "Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models",
+        "FoosBench: A Real-Robot Adversarial Benchmark",
+        "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+        "Efficient Real-World RL Post-Training in OOD Environments",
+        "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
+        "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+        "Soft Aerial Grasping with GP-Corrected Constant-Curvature Whole Body Planning",
+        "RoboExam: A Shared-Task Benchmark for Robotic Components and Systems",
+        "GeoAuto: Output-Level Geometry Supervision for Driving VLAs"
+      ]
     }
   ]
 }
