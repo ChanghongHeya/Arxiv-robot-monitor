@@ -2678,6 +2678,48 @@
         "RoboExam: A Shared-Task Benchmark for Robotic Components and Systems",
         "GeoAuto: Output-Level Geometry Supervision for Driving VLAs"
       ]
+    },
+    {
+      "run_at": "2026-12-15T19:58:01Z",
+      "lookback_days": 2,
+      "paper_count": 35,
+      "titles": [
+        "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+        "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+        "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs",
+        "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+        "PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation",
+        "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
+        "ScaleMore: Scaling Object Motion Representations for Robotic Manipulation",
+        "WindowWorld0: The Interface Between Video Prediction and Robot Control",
+        "Collective Robot Learning through Shared Motor Experience",
+        "Agentic Controller Design from Quantitative and Natural-Language Feedback",
+        "MRAS-WM: Test-Time Adaptation of Frozen World Models for Predictive Action Selection",
+        "CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models",
+        "Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning",
+        "Planning from Imitation: Slow Features and On-Policy Data for JEPA World Models",
+        "Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation",
+        "KA-VLA: A Kinematics-Aware Vision-Language-Action Model for Cross-Embodiment Transfer",
+        "Emerge-ICL: A Unified Interaction Context for Robot Use Agent System",
+        "Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System",
+        "Can an Optimizer Agent Replace a Learning-Rate Sweep? A Diagnostic Study of Agent-in-the-Loop Optimization for VLA Post-Training",
+        "InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation",
+        "Policy-Conditioned Agentic Teaching: LLMs as Teachers that Improve VLA Performance at the Competence Frontier",
+        "Vision-Grounded Metric Primitives for Precise and Compositional Robotic Manipulation",
+        "GET-VLA: Grounded Execution Tokens for Compact Vision-Language-Action Policies",
+        "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models",
+        "CAPE-VLA: Correntropy-Based Progressive Robust Learning for Continuous-Action VLA Models",
+        "Turning Actions Against Policies: Adversarial 3D Objects for Vision-Language-Action Models",
+        "Reasoning, Planning, Action: Physical-structured reasoning and dynamic planning for Articulated Object Manipulation Policy Learning",
+        "Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains",
+        "WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them",
+        "Beyond Force History: Coupled Force-Displacement Encoding and Active Probing for Contact-Rich VLAs",
+        "DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models",
+        "From Pixels to Structure: Compact State-Space Memory for Video World Models",
+        "Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models",
+        "Which VLAs Learn a Grasp That Transfers to New Object Positions?",
+        "StereoHOI: Metric 3D Hand-Object Interaction Recovery from Egocentric Stereo Videos"
+      ]
     }
   ]
 }
