@@ -2778,6 +2778,42 @@
         "SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference",
         "A trainable world-model environment platform for embodied animal simulation"
       ]
+    },
+    {
+      "run_at": "2026-12-19T05:53:13Z",
+      "lookback_days": 2,
+      "paper_count": 29,
+      "titles": [
+        "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+        "WAMology: What Matters in World Action Modeling",
+        "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+        "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
+        "Flow Policy Optimization with Steerable Editing",
+        "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
+        "Imitative Autonomous Play for Robotic World Model Data Collection",
+        "DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network",
+        "URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes",
+        "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+        "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+        "ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation",
+        "UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions",
+        "Native-RUA: Learning to Use Robots Beyond Action Policies",
+        "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+        "SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning",
+        "When Do Pathwise Policy Gradients Beat REINFORCE? Smoothing and Support in World Models and Simulators",
+        "SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation",
+        "Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals",
+        "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+        "Decoupled Latent Dynamics for Reconstruction-Free World Models",
+        "CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model",
+        "One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses",
+        "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?",
+        "PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models",
+        "Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning",
+        "Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference",
+        "UniPLM: Unified Physical Language Model for Autonomous Driving",
+        "KART: Key-Value Adapter for Rig Transfer to Generalize a Driving VLA Across Vehicle Platforms"
+      ]
     }
   ]
 }
