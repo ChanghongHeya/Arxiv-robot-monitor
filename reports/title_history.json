@@ -2814,6 +2814,12 @@
         "UniPLM: Unified Physical Language Model for Autonomous Driving",
         "KART: Key-Value Adapter for Rig Transfer to Generalize a Driving VLA Across Vehicle Platforms"
       ]
+    },
+    {
+      "run_at": "2026-12-21T06:46:36Z",
+      "lookback_days": 2,
+      "paper_count": 0,
+      "titles": []
     }
   ]
 }
