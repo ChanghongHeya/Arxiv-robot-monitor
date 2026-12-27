@@ -2944,6 +2944,12 @@
         "Not Your Average Joe: Role-Guided Robot Acclimation at Deployment",
         "ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving"
       ]
+    },
+    {
+      "run_at": "2026-12-27T06:47:57Z",
+      "lookback_days": 2,
+      "paper_count": 0,
+      "titles": []
     }
   ]
 }
