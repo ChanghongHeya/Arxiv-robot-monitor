@@ -2950,6 +2950,33 @@
       "lookback_days": 2,
       "paper_count": 0,
       "titles": []
+    },
+    {
+      "run_at": "2026-12-29T07:51:43Z",
+      "lookback_days": 2,
+      "paper_count": 20,
+      "titles": [
+        "RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation",
+        "GameLoop: Recurrent Decision Model for Real-Time Visual Game Control",
+        "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+        "CAPO: Real-World Reinforcement Learning for VLA via Corrective Adjoint Policy Optimization",
+        "ACA: Adaptive Action Chunking for Efficient Vision-Language-Action Asynchronous Inference",
+        "Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence",
+        "XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation",
+        "DM1-Flash: Towards Dexterous Intelligence",
+        "Depth-Only Adaptation of a Pretrained Vision-Language-Action Model via Paired RGB-Depth Images",
+        "Paidex: Dense Interaction Caption is All You Need",
+        "Harnessing General Foundation Models as World Models",
+        "Knowing Without Expecting: V-JEPA 2 Encodes What Agents Believe but Does Not Predict With It",
+        "Progressive Motion Fluency in Imitation Learning through MPC-Accelerated Execution and Continual Learning",
+        "Uncertainty-Aware Learning-Based Model Predictive Control for Field Robot Path Following on Snow and Ice",
+        "REGAIN: Understanding Failure Handling in Robot Foundation Models",
+        "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+        "FARVLA: A Force-Aligned Real2Sim2Real Pipeline with Residual Reinforcement Learning for Force-Aware VLA Models",
+        "Koopman-Based Model Predictive Control for Trajectory Tracking of Wheeled Mobile Robots on Slippery Surfaces with Residual Reinforcement Learning",
+        "Ananke-WorldModel via Contractive 4D Lorentz Dynamics",
+        "From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI"
+      ]
     }
   ]
 }
