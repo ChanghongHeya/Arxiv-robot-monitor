@@ -2977,6 +2977,53 @@
         "Ananke-WorldModel via Contractive 4D Lorentz Dynamics",
         "From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI"
       ]
+    },
+    {
+      "run_at": "2026-12-31T07:38:41Z",
+      "lookback_days": 2,
+      "paper_count": 40,
+      "titles": [
+        "Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation",
+        "COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy",
+        "Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes",
+        "Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed",
+        "S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models",
+        "Successor Targets for Representation Alignment in Decoder-Free World Models",
+        "When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models",
+        "Interject: Measuring the Value of Interrupting a Robot Policy",
+        "CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment",
+        "Test-Time Morphology Adaptation for Shared Model-Based Control",
+        "CodeDrive: An Agentic Code World Model for Autonomous Driving",
+        "Adversarially Robust Failure Monitoring for Vision--Language--Action Policies",
+        "ESD: Beyond Data and Model Scaling for Embodied Self-Driving",
+        "LaGym: Optimizing Autonomous Driving through Closed-Loop Interaction with Latent World Models",
+        "RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks",
+        "BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces",
+        "Entity-Centric Exploration through Latent Dynamics for Visual Reinforcement Learning",
+        "Why does $π_0$ forget to speak? Model stitching locates different captioning failures in $π_0$ and $π_{0.5}$",
+        "Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation",
+        "SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models",
+        "Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching",
+        "Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO",
+        "Outcome Testing and Grounding for Action-Conditioned Video World Models",
+        "What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation",
+        "MixWorld: Sim-and-Real Co-Training for Robotic World Models",
+        "CompWorld: Compositional Action Control for Video World Models",
+        "Neural Network Programming Across Architectures and Modalities",
+        "When and How to Apply Visual Instructions for Vision-Language-Action Models",
+        "Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations",
+        "When Actions Matter: Causal Affordances for Long-Horizon Credit Assignment in World Models",
+        "Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling",
+        "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+        "RegICL: In-Context Robot Learning with Region-Level Retrieval",
+        "OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving",
+        "DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding",
+        "When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models",
+        "Deixis: Following Counterfactual Robot Instructions through Two Points",
+        "AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving",
+        "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
+        "Two Birds, One Token: A Shared Representation for Unified World Modeling and Policy Learning in Minecraft"
+      ]
     }
   ]
 }
