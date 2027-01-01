@@ -3024,6 +3024,40 @@
         "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
         "Two Birds, One Token: A Shared Representation for Unified World Modeling and Policy Learning in Minecraft"
       ]
+    },
+    {
+      "run_at": "2027-01-01T07:50:03Z",
+      "lookback_days": 2,
+      "paper_count": 27,
+      "titles": [
+        "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+        "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+        "CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation",
+        "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+        "CFG-DAgger: Learning from Corrections, Steering Away from Mistakes",
+        "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+        "PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies",
+        "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees",
+        "StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies",
+        "Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes",
+        "SnakeVLA: A Vision-Language-Action Model for Snake Robots",
+        "FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift",
+        "Ontology World Models",
+        "ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies",
+        "ZYT-MoBoT-0.5: A Generalist Robot Mobility System",
+        "JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models",
+        "ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation",
+        "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera",
+        "From Actions to Consequences: Consequence-Grounded Action Latents with Test-Time Alignment for Robot Policies",
+        "RoGE: Benchmarking Robot Adaptation in a Changing World",
+        "A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision",
+        "Stochastic Model Predictive Control with Bilinear Gaussian Process-Koopman Models",
+        "Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control",
+        "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control",
+        "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+        "Ora: Real-Time, Long-Context Robot Intelligence",
+        "PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation"
+      ]
     }
   ]
 }
